@@ -1,0 +1,121 @@
+/* ============================================
+   ESTILOS DEL HEADER Y NAVEGACIÓN
+   Header sticky, logo y navegación principal
+   ============================================ */
+
+.header {
+    /* Estilos del encabezado principal */
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    color: var(--white-color);
+    padding: var(--spacing-md) 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: var(--shadow-md);
+}
+
+.header .container {
+    /* Disposición flexbox para header */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--spacing-lg);
+    flex-wrap: wrap;
+}
+
+/* Logo de la empresa */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+    color: var(--white-color);
+}
+
+.logo i {
+    /* Icono del logo */
+    font-size: 28px;
+}
+
+/* Barra de navegación */
+.navbar {
+    /* Contenedor de botones de navegación */
+    display: flex;
+    gap: var(--spacing-sm);
+    flex-wrap: wrap;
+}
+
+/* Botones de navegación */
+.nav-btn {
+    /* Estilos de los botones de pestaña */
+    background-color: rgba(255, 255, 255, 0.2);
+    color: var(--white-color);
+    border: 2px solid transparent;
+    padding: var(--spacing-sm) var(--spacing-md);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.nav-btn:hover {
+    /* Efecto al pasar el mouse */
+    background-color: rgba(255, 255, 255, 0.3);
+    transform: translateY(-2px);
+}
+
+.nav-btn.active {
+    /* Botón activo (pestaña seleccionada) */
+    background-color: var(--white-color);
+    color: var(--primary-color);
+    border-color: var(--white-color);
+    font-weight: bold;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+@media (max-width: 768px) {
+    /* Header con orientación vertical en móviles */
+    .header .container {
+        flex-direction: column;
+        gap: var(--spacing-md);
+    }
+    
+    /* Navbar en dos líneas */
+    .navbar {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    /* Botones más grandes en móviles */
+    .nav-btn {
+        flex: 1;
+        min-width: 100px;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    /* Logo más pequeño */
+    .logo {
+        font-size: 18px;
+    }
+    
+    .logo i {
+        font-size: 22px;
+    }
+    
+    /* Botones de navegación más pequeños */
+    .nav-btn {
+        padding: var(--spacing-xs) var(--spacing-sm);
+        font-size: 12px;
+    }
+}

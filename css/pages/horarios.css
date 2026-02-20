@@ -1,0 +1,119 @@
+/* ============================================
+   ESTILOS PÁGINA HORARIOS
+   Cards de horarios y información de atención
+   ============================================ */
+
+/* Grid de horarios */
+.horarios-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--spacing-lg);
+    margin-top: var(--spacing-lg);
+}
+
+/* Tarjeta de horario */
+.horario-card {
+    background: var(--white-color);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.horario-card:hover {
+    /* Efecto al pasar el mouse */
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+/* Encabezado de tarjeta de horario */
+.horario-header {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: var(--white-color);
+    padding: var(--spacing-lg);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+}
+
+.horario-header i {
+    /* Icono en encabezado */
+    font-size: 28px;
+}
+
+.horario-header h3 {
+    margin: 0;
+    font-size: 18px;
+}
+
+/* Contenido de horario */
+.horario-content {
+    padding: var(--spacing-lg);
+}
+
+.horario-content p {
+    margin-bottom: var(--spacing-md);
+    font-weight: 600;
+    color: var(--dark-color);
+}
+
+/* Lista de días y horarios */
+.dias-horarios {
+    list-style: none;
+}
+
+.dias-horarios li {
+    /* Elemento de día y hora */
+    display: flex;
+    justify-content: space-between;
+    padding: var(--spacing-sm) 0;
+    border-bottom: 1px solid var(--light-color);
+}
+
+.dias-horarios li:last-child {
+    border-bottom: none;
+}
+
+.dias-horarios .dia {
+    /* Nombre del día */
+    font-weight: 600;
+    color: var(--dark-color);
+}
+
+.dias-horarios .hora {
+    /* Horario */
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+@media (max-width: 768px) {
+    /* Grid en dos columnas en tablets */
+    .horarios-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .horario-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--spacing-sm);
+    }
+}
+
+@media (max-width: 480px) {
+    /* Grid en una columna en móviles */
+    .horarios-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .horario-header {
+        padding: var(--spacing-md);
+    }
+    
+    .horario-content {
+        padding: var(--spacing-md);
+    }
+}

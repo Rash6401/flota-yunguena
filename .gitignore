@@ -1,0 +1,62 @@
+# Flota Yungueña - Web de Reservas de Transporte
+
+Página web profesional para gestión de reservas de transporte con sistema completo de búsqueda de rutas, pasajes y reservas online.
+
+## Características
+
+- ✅ 5 Pestañas principales (Inicio, Rutas, Pasajes, Reserva, Horarios)
+- ✅ Sistema CRUD modular
+- ✅ Validaciones en tiempo real
+- ✅ Almacenamiento local (localStorage)
+- ✅ Integración WhatsApp
+- ✅ Diseño responsivo (móvil, tablet, desktop)
+- ✅ 2000+ líneas de código comentado
+
+## Cómo Usar
+
+1. Abre `index.html` en tu navegador
+2. Navega por las pestañas
+3. Completa una reserva
+4. Las reservas se guardan automáticamente
+
+## Personalización
+
+Edita `js/utils/constants.js` para cambiar:
+- Nombre de la empresa
+- Rutas disponibles
+- Horarios de operación
+- Número de WhatsApp
+- Colores (en `css/main.css`)
+
+## Estructura de Carpetas
+
+```
+├── index.html
+├── css/
+│   ├── main.css
+│   ├── header.css
+│   ├── footer.css
+│   └── pages/
+├── js/
+│   ├── app.js
+│   ├── utils/
+│   ├── modules/
+│   └── pages/
+└── assets/
+```
+
+## Documentación
+
+- `README.md` - Documentación técnica completa
+- `GUIA_RAPIDA.md` - Guía para principiantes
+- `FLUJO_Y_CRUD.md` - Flujos y operaciones CRUD
+- `EJEMPLOS_PRACTICOS.md` - 10 ejemplos prácticos
+
+## Licencia
+
+Libre para usar y personalizar
+
+## Autor
+
+Creado: Febrero 19, 2026
+Empresa: Flota Yungueña

@@ -1,0 +1,85 @@
+/* ============================================
+   ESTILOS PÁGINA RUTAS DE VIAJE
+   Cards de rutas y información de viajes
+   ============================================ */
+
+/* Grid de rutas */
+.routes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--spacing-lg);
+    margin-top: var(--spacing-lg);
+}
+
+/* Tarjeta de ruta */
+.route-card {
+    background: var(--white-color);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    overflow: hidden;
+    transition: all 0.3s ease;
+    border-top: 4px solid var(--primary-color);
+}
+
+.route-card:hover {
+    /* Efecto al pasar el mouse */
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+/* Encabezado de tarjeta de ruta */
+.route-header {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: var(--white-color);
+    padding: var(--spacing-md);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.route-header h3 {
+    margin: 0;
+    font-size: 18px;
+}
+
+/* Contenido de ruta */
+.route-info {
+    padding: var(--spacing-lg);
+}
+
+.route-info p {
+    /* Párrafos con información de ruta */
+    margin-bottom: var(--spacing-sm);
+    font-size: 14px;
+}
+
+.route-info i {
+    /* Iconos en rutas */
+    color: var(--primary-color);
+    margin-right: var(--spacing-xs);
+    width: 20px;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+@media (max-width: 768px) {
+    /* Grid en dos columnas en tablets */
+    .routes-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    /* Grid en una columna en móviles */
+    .routes-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .route-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--spacing-sm);
+    }
+}

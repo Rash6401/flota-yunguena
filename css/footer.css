@@ -1,0 +1,90 @@
+/* ============================================
+   ESTILOS DEL FOOTER
+   Pie de página con contacto y redes sociales
+   ============================================ */
+
+.footer {
+    /* Pie de página */
+    background: linear-gradient(135deg, var(--secondary-color), var(--dark-color));
+    color: var(--white-color);
+    padding: var(--spacing-xl) 0 var(--spacing-md);
+    margin-top: var(--spacing-xl);
+}
+
+/* Contenido del footer */
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--spacing-lg);
+    margin-bottom: var(--spacing-lg);
+}
+
+/* Sección del footer */
+.footer-section h4 {
+    /* Títulos del footer */
+    margin-bottom: var(--spacing-md);
+    font-size: 16px;
+}
+
+.footer-section p {
+    /* Párrafos del footer */
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* Enlaces sociales */
+.social-links {
+    display: flex;
+    gap: var(--spacing-md);
+    flex-wrap: wrap;
+}
+
+.social-links a {
+    /* Enlaces en redes sociales */
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: var(--white-color);
+    border-radius: 50%;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-size: 18px;
+}
+
+.social-links a:hover {
+    background-color: var(--primary-color);
+    transform: translateY(-3px);
+}
+
+/* Parte inferior del footer */
+.footer-bottom {
+    text-align: center;
+    padding-top: var(--spacing-md);
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    font-size: 12px;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+@media (max-width: 768px) {
+    /* Footer más compacto en móviles */
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    /* Footer en una columna en móviles pequeños */
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .footer {
+        padding: var(--spacing-lg) 0 var(--spacing-md);
+    }
+}

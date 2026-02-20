@@ -1,0 +1,91 @@
+/* ============================================
+   ESTILOS PÁGINA PASAJES
+   Formulario de búsqueda y tabla de pasajes
+   ============================================ */
+
+/* Contenedor de formulario de búsqueda */
+.search-form {
+    background: linear-gradient(135deg, var(--light-color), var(--white-color));
+    padding: var(--spacing-lg);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--spacing-md);
+    margin: var(--spacing-lg) 0;
+    align-items: flex-end;
+}
+
+/* Contenedor de resultados */
+.pasajes-resultados {
+    background: var(--white-color);
+    padding: var(--spacing-lg);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    margin-top: var(--spacing-lg);
+}
+
+.pasajes-resultados h3 {
+    color: var(--secondary-color);
+    margin-bottom: var(--spacing-md);
+}
+
+/* Tabla */
+.tabla-pasajes {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: var(--spacing-md);
+}
+
+.tabla-pasajes thead {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: var(--white-color);
+}
+
+.tabla-pasajes th {
+    padding: var(--spacing-md);
+    text-align: left;
+    font-weight: bold;
+}
+
+.tabla-pasajes td {
+    padding: var(--spacing-md);
+    border-bottom: 1px solid var(--light-color);
+}
+
+.tabla-pasajes tbody tr:hover {
+    background-color: var(--light-color);
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+@media (max-width: 768px) {
+    /* Formulario en una columna */
+    .search-form {
+        grid-template-columns: 1fr;
+    }
+    
+    /* Tabla más compacta */
+    .tabla-pasajes {
+        font-size: 12px;
+    }
+    
+    .tabla-pasajes th,
+    .tabla-pasajes td {
+        padding: var(--spacing-sm);
+    }
+}
+
+@media (max-width: 480px) {
+    /* Tabla muy compacta en móviles */
+    .tabla-pasajes {
+        font-size: 11px;
+    }
+    
+    .tabla-pasajes th,
+    .tabla-pasajes td {
+        padding: 5px;
+    }
+}
